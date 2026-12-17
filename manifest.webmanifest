@@ -1,0 +1,17 @@
+{
+  "name": "Temel Dinî Bilgiler Yarışma Hazırlık",
+  "short_name": "Dinî Bilgiler",
+  "description": "İslam 1 ve İslam 2 kitaplarına göre konu özetleri, tekrar kartları, pekiştirme soruları ve 40 deneme testi.",
+  "lang": "tr",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14296f",
+  "theme_color": "#14296f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
