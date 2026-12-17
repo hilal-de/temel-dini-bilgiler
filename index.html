@@ -194,10 +194,10 @@ select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radiu
 <footer><div class="wrap">Kaynak: MEB 2026 <i>Temel Dinî Bilgiler Ders Kitabı (İslam 1)</i> ve <i>(İslam 2)</i>. Özetler ve sorular kitap metnine göre hazırlanmıştır. Ayet ve hadis kaynakları özet amaçlıdır; anlamlar meal olarak verilmiştir. İlerlemen bu cihazda saklanır; internet olmadan da çalışır.</div></footer>
 <dialog id="dlg"><div id="dlgBody"></div><div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn ghost" id="dlgNo">Vazgeç</button><button class="btn" id="dlgYes">Tamam</button></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="data.js"></script>
+<script src="data.js?v=1797524388"></script>
 <script src="vendor/three.min.js"></script>
-<script src="scenes.js"></script>
-<script src="app.js"></script>
-<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+<script src="scenes.js?v=1797524388"></script>
+<script src="app.js?v=1797524388"></script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>{var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{})});</script>
 </body>
 </html>
