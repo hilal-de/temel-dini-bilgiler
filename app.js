@@ -177,7 +177,7 @@ function vHome() {
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <div>
-      <p class="school">Gazeteci Çetin Altan Mesleki ve Teknik Anadolu Lisesi · Temel Dini Bilgiler Dersi</p>
+      <p class="school">Gazeteci Çetin Altan Mesleki ve Teknik Anadolu Lisesi · Temel Dini Bilgiler Dersi<br>DKAB Öğretmeni Hilal İslamoğlu</p>
       <h1>Yarışmaya iki kitapla, adım adım hazırlan</h1>
       <p>İslam 1 ve İslam 2 kitaplarının 8 ünitesi ve 35 konusu: kısa özetler, 3D modeller, aralıklı tekrar kartları, pekiştirme soruları ve 30 soruluk 40 deneme.</p>
       <div class="row"><a class="btn tq" href="#${nextTopic ? 'konu-' + nextTopic.id : 'konular'}">${readN ? 'Kaldığın yerden devam et' : 'İlk konuyla başla'}</a><a class="btn alt" style="color:#fff;border-color:#fff" href="#testler">Testlere git</a></div>
