@@ -7,11 +7,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Dinî Bilgiler">
+<meta name="apple-mobile-web-app-title" content="GCA MTAL Temel Dini Bilgiler">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<title>Temel Dinî Bilgiler Yarışma Hazırlık</title>
+<title>GCA MTAL Temel Dini Bilgiler</title>
 <meta name="claude:search" content="Lise Temel Dinî Bilgiler (İslam 1 ve İslam 2) ders kitaplarına göre hazırlanmış yarışma çalışma uygulaması. Ünite ünite konu özetleri, 3D görseller, aralıklı tekrar kartları, pekiştirme soruları ve 30 soruluk 40 deneme testi içerir. Zayıf konuları ve test netlerini gösteren analiz ekranı vardır. İznik mavisi ve turkuaz renkli, quiz ve flashcard uygulamasına benzer bir çalışma platformu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +38,7 @@ header.top .wrap,.wrap{padding-left:max(18px,env(safe-area-inset-left));padding-
 header.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
 .brand{display:flex;align-items:center;gap:10px;font:700 19px Alegreya,serif;color:#fff;text-decoration:none;white-space:nowrap}
 .brand svg{flex:none}
+@media(max-width:520px){.brand{font-size:16px}}
 nav.main{display:flex;gap:4px;margin-left:auto}
 nav.main a{color:#d7e0ff;text-decoration:none;padding:9px 12px;border-radius:10px;font-weight:600;font-size:15px}
 nav.main a.on{background:rgb(255 255 255/.14);color:#fff}
@@ -69,6 +70,7 @@ main{min-height:70vh}
 /* hero */
 .hero{background:linear-gradient(160deg,#14296f 0%,#1b3a9c 60%,#0b8a93 140%);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:center;min-height:400px}
+.hero .school{display:inline-block;margin:0 0 10px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;font:600 13px/1.35 Inter,sans-serif;letter-spacing:.02em;max-width:none}
 .hero p{color:#d8e2ff;max-width:56ch;font-size:17px}
 .hero .stage{height:400px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:22px}.hero .stage{height:300px;order:-1}}
@@ -175,12 +177,12 @@ select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radiu
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="#home"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#2fd0d6" stroke-width="7"><rect x="22" y="22" width="56" height="56"/><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#d6a21e"/></svg>Temel Dinî Bilgiler</a>
+<a class="brand" href="#home"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#2fd0d6" stroke-width="7"><rect x="22" y="22" width="56" height="56"/><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#d6a21e"/></svg>GCA MTAL Temel Dini Bilgiler</a>
 <nav class="main" id="nav"></nav>
 </div></header>
 <main id="app"><div class="loading">Uygulama yükleniyor…</div></main>
 <nav class="bottom" id="bnav"></nav>
-<footer><div class="wrap">Kaynak: MEB ortaöğretim <i>Temel Dinî Bilgiler (İslam 1)</i> ve <i>(İslam 2)</i> ders kitapları ile ilgili öğretim programlarının ünite yapısı. Ayet ve hadis kaynakları özet amaçlıdır; anlamlar meal olarak verilmiştir. İlerlemen bu cihazda saklanır; internet olmadan da çalışır.</div></footer>
+<footer><div class="wrap">Kaynak: MEB 2026 <i>Temel Dinî Bilgiler Ders Kitabı (İslam 1)</i> ve <i>(İslam 2)</i>. Özetler ve sorular kitap metnine göre hazırlanmıştır. Ayet ve hadis kaynakları özet amaçlıdır; anlamlar meal olarak verilmiştir. İlerlemen bu cihazda saklanır; internet olmadan da çalışır.</div></footer>
 <dialog id="dlg"><div id="dlgBody"></div><div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn ghost" id="dlgNo">Vazgeç</button><button class="btn" id="dlgYes">Tamam</button></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="data.js"></script>

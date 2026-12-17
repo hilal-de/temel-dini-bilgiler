@@ -1,6 +1,6 @@
 {
-  "name": "Temel Dinî Bilgiler Yarışma Hazırlık",
-  "short_name": "Dinî Bilgiler",
+  "name": "GCA MTAL Temel Dini Bilgiler",
+  "short_name": "GCA MTAL Temel Dini Bilgiler",
   "description": "İslam 1 ve İslam 2 kitaplarına göre konu özetleri, tekrar kartları, pekiştirme soruları ve 40 deneme testi.",
   "lang": "tr",
   "start_url": "./index.html#home",

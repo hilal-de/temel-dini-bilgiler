@@ -5,7 +5,7 @@ const app = $('#app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const trLow = s => s ? s.charAt(0).toLocaleLowerCase('tr') + s.slice(1) : s;
-const KEEP = /suresi|^Hz\.|^Allah|^Kur'an|^Ebu |^Ahmed|^Muaz|^Zeyd|^Varaka|^Ahi |^Necmeddin|^Üsküdar|^Doğu ve Batı|^Özgürlüğe|^Demokratik|^Dayton|^Bosna|^Saraybosna|^Mecelle|^Faruk|^Kudüs|^Tahire|^Şam$|^Hüzün|^Meysere|^Münker|^Cebrail|^İsrafil|^Kadir|^Miraç|^Ramazan|^Hacerülesved|^Veda|^Mina$|^Safa$|^Zilhicce|^Kurban Bayramı|^Şevval|^Arafat|^İslam|^Bilge Kral|^Edille|^Hezarfen|^Hz/;
+const KEEP = /suresi|^Hz\.|^Allah|^Kur'an|^Ebu |^Ahmed|^Muaz|^Zeyd|^Varaka|^Ahi |^Necmeddin|^Üsküdar|^Doğu ve Batı|^Özgürlüğe|^Demokratik|^Dayton|^Bosna|^Saraybosna|^Mecelle|^Faruk|^Kudüs|^Tahire|^Şam$|^Hüzün|^Meysere|^Münker|^Cebrail|^İsrafil|^Kadir|^Miraç|^Ramazan|^Hacerülesved|^Veda|^Mina$|^Safa$|^Zilhicce|^Kurban Bayramı|^Şevval|^Arafat|^İslam|^Bilge Kral|^Edille|^Hezarfen|^Hz|^İmam |^Ahmet |^Haşr|^Süheyl|^Hucurat|^Taha$|^Fatma|^Mehmet |^Furkan|^Mâlik|^Keçeci|^Gurabahane|^Rahman$|^İbni |^Medyen|^Tacire|^Hacun|^Reyyân|^Maide|^Nahl|^Cuma$|^Rad$|^Ankebut|^Mekke|^Makam|^Müzdelife|^Mescid|^Medine|^Kevser|^Âl-i/;
 const inSentence = (sent, a) => sent.indexOf('___') > 0 && !KEEP.test(a) ? trLow(a) : a;
 const fill = (sent, a) => sent.replace('___', inSentence(sent, a));
 function hash(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
@@ -177,6 +177,7 @@ function vHome() {
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <div>
+      <p class="school">Gazeteci Çetin Altan Mesleki ve Teknik Anadolu Lisesi · Temel Dini Bilgiler Dersi</p>
       <h1>Yarışmaya iki kitapla, adım adım hazırlan</h1>
       <p>İslam 1 ve İslam 2 kitaplarının 8 ünitesi ve 35 konusu: kısa özetler, 3D modeller, aralıklı tekrar kartları, pekiştirme soruları ve 30 soruluk 40 deneme.</p>
       <div class="row"><a class="btn tq" href="#${nextTopic ? 'konu-' + nextTopic.id : 'konular'}">${readN ? 'Kaldığın yerden devam et' : 'İlk konuyla başla'}</a><a class="btn alt" style="color:#fff;border-color:#fff" href="#testler">Testlere git</a></div>
